@@ -14,11 +14,6 @@ Make sure the following are installed:
 ## Recommended Checks
 Run these commands to verify installation:
 
-```bash
-node -v
-npm -v
-git --version
-
 ## Fresh Start Deployment Direction
 
 This project will be restarted with a clean setup while keeping the same custom domain.
@@ -51,3 +46,9 @@ For the React frontend, expected build setup will be:
 - VS Code will be the main development editor
 - Codex extension will be used inside VS Code
 - GitHub Wiki will store project documentation and learning notes
+
+```bash
+node -v
+npm -v
+git --version
+
